@@ -101,6 +101,7 @@ int purify(int p) {
     printf(""O"lld:\n",count);
     for (k=0;k<=level;k++) print_option(choice[k],stdout);
 @y
+  if (!last_edge) goto recover;
   count++;
   if (spacing && (count mod spacing==0)) {
     register int x,y,x0,y0,prev;
