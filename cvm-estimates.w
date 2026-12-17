@@ -124,7 +124,7 @@ Jean Vuillemin under the name ``Cartesian tree'' in
 @^Vuillemin, Jean Etienne@>
 then renamed and extended by Cecilia Aragon and Raimund Seidel in
 {\sl IEEE Symposium on Foundations of Computer Science\/ \bf30} (1989),
-540--546.
+540--545.
 @^Aragon, Cecilia Rodriguez@>@^Seidel, Raimund@>
 Indeed, it matches the CVM algorithm so nicely, I almost suspect that
 treaps were invented for precisely this application.
